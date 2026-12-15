@@ -42,7 +42,7 @@ export default function ListEmployeeComponent({ employees, onDelete }: ListEmplo
           <p className="text-body-secondary mb-0">Choose another department to browse the remaining employees.</p>
         </div>
       ) : (
-        <div className="table-responsive" role="region" aria-label="Employee table, scroll horizontally on small screens" tabIndex={0}>
+        <div className="table-responsive position-relative" role="region" aria-label="Employee table, scroll horizontally on small screens" tabIndex={0}>
           <table className="table table-bordered table-striped table-hover align-middle text-nowrap mb-0">
             <caption className="visually-hidden">Employees in the selected department. Rows can be selected with Enter or Space.</caption>
             <thead className="table-dark">
